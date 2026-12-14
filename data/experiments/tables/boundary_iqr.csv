@@ -1,0 +1,19 @@
+﻿dataset,scope,profile,gc,rate,cpu,ram_mib,metric,units,total,oom,technical_invalid,missing_among_valid,n,q1,median,q3,iqr
+boundary3200,table_resource_cell,catalog,green,3200,0.25,128,gc_cpu_s,CPU s,5,0,0,0,5,0.325440556,0.391098979,0.392398592,0.066958036
+boundary3200,table_resource_cell,catalog,green,3200,0.25,128,p99_ms,ms,5,0,0,0,5,32.882,33.048,33.987,1.105000000000004
+boundary3200,table_resource_cell,catalog,green,3200,0.25,128,normalized_gc_cpu,CPU s/s,5,0,0,5,0,,,,
+boundary3200,table_resource_cell,catalog,old,3200,0.25,128,gc_cpu_s,CPU s,5,0,0,0,5,0.48168437799999997,0.778135704,0.84023106,0.35854668200000006
+boundary3200,table_resource_cell,catalog,old,3200,0.25,128,p99_ms,ms,5,0,0,0,5,46.838,47.138,47.358,0.519999999999996
+boundary3200,table_resource_cell,catalog,old,3200,0.25,128,normalized_gc_cpu,CPU s/s,5,0,0,5,0,,,,
+boundary3200,table_resource_cell,linked,green,3200,0.25,128,gc_cpu_s,CPU s,5,0,0,0,5,2.562534846,3.367684281,3.4349352499999997,0.8724004039999995
+boundary3200,table_resource_cell,linked,green,3200,0.25,128,p99_ms,ms,5,0,0,0,5,81.75,82.976,84.617,2.8670000000000044
+boundary3200,table_resource_cell,linked,green,3200,0.25,128,normalized_gc_cpu,CPU s/s,5,0,0,5,0,,,,
+boundary3200,table_resource_cell,linked,old,3200,0.25,128,gc_cpu_s,CPU s,5,0,0,0,5,11.888212198,12.264794856,12.490348430000001,0.6021362320000012
+boundary3200,table_resource_cell,linked,old,3200,0.25,128,p99_ms,ms,5,0,0,0,5,92.362,92.715,92.778,0.416000000000011
+boundary3200,table_resource_cell,linked,old,3200,0.25,128,normalized_gc_cpu,CPU s/s,5,0,0,5,0,,,,
+boundary3200,table_resource_cell,scalar,green,3200,0.25,128,gc_cpu_s,CPU s,5,0,0,0,5,1.970745407,2.133969103,2.16937536,0.1986299530000002
+boundary3200,table_resource_cell,scalar,green,3200,0.25,128,p99_ms,ms,5,0,0,0,5,49.271,49.484,53.716,4.445
+boundary3200,table_resource_cell,scalar,green,3200,0.25,128,normalized_gc_cpu,CPU s/s,5,0,0,5,0,,,,
+boundary3200,table_resource_cell,scalar,old,3200,0.25,128,gc_cpu_s,CPU s,5,0,0,0,5,2.135592122,2.2426512450000002,2.581913135,0.4463210130000004
+boundary3200,table_resource_cell,scalar,old,3200,0.25,128,p99_ms,ms,5,0,0,0,5,49.767,50.274,53.855,4.087999999999994
+boundary3200,table_resource_cell,scalar,old,3200,0.25,128,normalized_gc_cpu,CPU s/s,5,0,0,5,0,,,,

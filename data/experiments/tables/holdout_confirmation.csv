@@ -1,0 +1,10 @@
+﻿gc,rate,cpu,ram_mib,methods,passes,oom,slo_fail,invalid,status,median_p99_ms
+green,3200,0.25,48,bayes cost pars,4,1,0,0,rejected,31.7215
+green,3200,0.5,48,static,5,0,0,0,accepted,1.514
+green,4800,0.25,96,bayes,4,1,0,0,rejected,72.852
+green,4800,0.5,48,cost pars,5,0,0,0,accepted,22.487
+green,4800,0.5,96,static,5,0,0,0,accepted,19.426
+old,3200,0.25,48,bayes cost pars,5,0,0,0,accepted,29.054
+old,3200,0.5,48,static,5,0,0,0,accepted,1.487
+old,4800,0.5,48,bayes cost pars,5,0,0,0,accepted,17.651
+old,4800,0.5,96,static,5,0,0,0,accepted,22.858
